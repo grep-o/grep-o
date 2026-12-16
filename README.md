@@ -8,4 +8,4 @@ Yerevan, Armenia · remote on European hours.
 - Previously: DeFi RFQ at Finery Markets, portfolio team lead at CoinStats.
 
 Most of my work lives in private repositories; the pinned ones are public experiments.
-[LinkedIn](<your LinkedIn URL>) · [Telegram](https://t.me/grep_o)
+[LinkedIn](<https://www.linkedin.com/in/sahakyan-onik/>) · [Telegram](https://t.me/grep_o)
