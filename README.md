@@ -1,9 +1,11 @@
-# Hi, I'm Onik! 👋
+### Onik Sahakyan
 
-Full-stack developer with 5+ years in blockchain and backend development. Founded Flicker
-from ground up and led Portfolio team of 5 at CoinStats. Specialized in Rust, TypeScript, and
-blockchain technologies with proven ability to architect and deliver complex systems.
+Backend lead in fintech and crypto infrastructure. Rust and TypeScript.
+Yerevan, Armenia · remote on European hours.
 
-📫 Get in Touch
-- Email: onik.sahakyan.09@gmail.com
-- [LinkedIn](https://www.linkedin.com/in/sahakyan-onik/) | [Twitter](https://x.com/grep_o)
+- Lead the backend at Rebind: API, chain indexer, payments, Kubernetes, observability.
+- Build [Flicker](https://flicker.finance) in Rust: market analysis and alerts, web and mobile.
+- Previously: DeFi RFQ at Finery Markets, portfolio team lead at CoinStats.
+
+Most of my work lives in private repositories; the pinned ones are public experiments.
+[LinkedIn](<your LinkedIn URL>) · [Telegram](https://t.me/grep_o)
